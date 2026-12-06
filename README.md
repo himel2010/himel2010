@@ -2,6 +2,8 @@
 
 I'm a full-stack software engineer building web applications with TypeScript and Python.
 
+I like finding and solving inconveniences of everyday.
+
 ## Featured project
 
 ### [Question Bank](https://github.com/himel2010/question-bank)
